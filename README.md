@@ -45,9 +45,8 @@ A complete **micro-frontends** example built with Module Federation 2.0: a host,
 
 | Project | What it is | Stack |
 |---|---|---|
-| [simple-project-fe](https://github.com/BrunoFAC/simple-project-fe) | <one sentence> | TypeScript, React |
-| [simple-project-api](https://github.com/BrunoFAC/simple-project-api) | <one sentence> | TypeScript, Node.js |
-| [electronic-vote](https://github.com/BrunoFAC/Eletronic_Vote_NodeJs_ReactJS) | <one sentence> | Node.js, React |
+| [simple-project-fe](https://github.com/BrunoFAC/simple-project-fe) | <Default starter FE> | TypeScript, React |
+| [simple-project-api](https://github.com/BrunoFAC/simple-project-api) | <Default starter BE> | TypeScript, Node.js |
 
 ---
 
