@@ -2,7 +2,7 @@
 
 **Frontend developer** focused on React and TypeScript, with a strong interest in frontend architecture: micro-frontends, design systems, accessibility and performance.
 
-<sub>📍 <city, country> · 💬 Portuguese / English</sub>
+<sub>📍 <Portugal, Aveiro> · 💬 Portuguese / English</sub>
 
 ---
 
